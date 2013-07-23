@@ -16,6 +16,7 @@ Working together is better.  :)
     * [[Steve Klabnik]]
 * Recent Conferences
     * [[Lone Star Ruby Conference 2013]]
+    * [[RailsConf 2013]]
     * [[WindyCityRails 2012]]
 
 <!-- Most recent 2 or 3 conferences are listed above -->

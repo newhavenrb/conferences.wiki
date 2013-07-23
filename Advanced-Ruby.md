@@ -13,7 +13,7 @@ This training covers the following topics:
 ## Summary
 
   * In Ruby, everything is an object, you can define methods on class level and instance level.
-  * `inlcude` is for instance methods and `extend` is for class methods, you can also use `include` to do `extend`
+  * `include` is for instance methods and `extend` is for class methods, you can also use `include` to do `extend`
   * learn how to use `prepend` to effeciently do Fiboniacci method
   * `method missing` is powerful and dangerous (see example)
 

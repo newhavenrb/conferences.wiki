@@ -14,6 +14,7 @@ If you like the idea of a conference wiki, please consider [[helping us|How you 
 
 ### 2013
 
+* [[AWS re:Invent 2013]] - November 12-15 - Las Vegas, Nevada
 * [[Lone Star Ruby Conference 2013]] - July 18-20 - Austin, Texas
 * [[RailsConf 2013]] - April 29 - May 2 - Portland, OR
 * [RubyNation](http://www.rubynation.org/) - June 13-15

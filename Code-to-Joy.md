@@ -52,7 +52,7 @@ Good for maybe a command line app
 ### Enumerators
 What does this do?
 ```ruby
-Kernal.to_enum
+Kernel.to_enum
 ```
 Turns our method that yields into an iterable object
 

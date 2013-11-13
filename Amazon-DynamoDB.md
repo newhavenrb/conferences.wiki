@@ -68,3 +68,6 @@ Not part of the talk:
 * [Ruby SDK](http://docs.aws.amazon.com/AWSRubySDK/latest/AWS/DynamoDB.html), not aware of a generic wrapper for KV stores that supports it
 * Migration strategy to/from DynamoDB is unclear to me
 * Related: [SimpleDB](http://en.wikipedia.org/wiki/Amazon_SimpleDB) (also Amazon proprietary), [MongoDB](http://www.aws-partner-directory.com/PartnerDirectory/PartnerDetail?id=1927), [Couchbase](http://www.aws-partner-directory.com/PartnerDirectory/PartnerDetail?id=8446), Cassandra, Riak
+
+
+hello!

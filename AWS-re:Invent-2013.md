@@ -1,4 +1,4 @@
-* [[Amazon DynamoDB]]
+* [[Amazon DynamoDB]] - Production NoSQL in an Hour: Introduction to Amazon DynamoDB
 
 ## External links
 

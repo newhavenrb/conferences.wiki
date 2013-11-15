@@ -22,3 +22,4 @@ Tests
 * Testing at scale means you might have to do some thinking about data storage and parsing
 * Filesystem, system calls, etc can greatly influence results of CPU, etc.
 * SPEC CPU2006 http://spec.org has results
+* Think about costs when running tests -- if you don't need it, don't measure it, and remove any iterations you don't really need (e.g. because of running on multiple instances)

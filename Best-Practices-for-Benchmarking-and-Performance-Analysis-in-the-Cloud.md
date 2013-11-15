@@ -21,3 +21,4 @@ Tests
 * geekbench (blackbox)
 * Testing at scale means you might have to do some thinking about data storage and parsing
 * Filesystem, system calls, etc can greatly influence results of CPU, etc.
+* SPEC CPU2006 http://spec.org has results

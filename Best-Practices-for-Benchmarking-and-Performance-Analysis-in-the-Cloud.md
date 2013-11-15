@@ -6,3 +6,5 @@
 
 * Benchmarking in the cloud is different because of layers of abstraction -> more variability
 * Use a good AMI -- some vary a lot, but highly tested ones don't
+
+* Comparing on-premise vs cloud (same benchmarks

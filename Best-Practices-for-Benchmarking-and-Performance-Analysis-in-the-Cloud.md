@@ -19,5 +19,4 @@ Tests
 
 * 10 instances...
 * geekbench (blackbox)
-
-
+* Testing at scale means you might have to do some thinking about data storage and parsing

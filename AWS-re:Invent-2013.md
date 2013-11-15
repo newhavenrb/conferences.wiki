@@ -2,6 +2,7 @@
 * [[Why You Need to Stop Worrying About prodweb001 And Start Loving i-98fb9856]]
 * [[Amazon RDS PostgreSQL]]
 * [[Best Practices for Benchmarking and Performance Analysis in the Cloud]]
+* [[Auto-scaling]]
 
 ## External links
 

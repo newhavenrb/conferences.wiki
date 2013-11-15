@@ -12,3 +12,7 @@
 * Choosing a benchmark (geekbench, ...)
 * Know what you're actually measuring with your tool
 * How do you know when you're done?
+
+Tests
+
+* 10 instances...

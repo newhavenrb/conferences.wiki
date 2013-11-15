@@ -1,6 +1,6 @@
 * [[Amazon DynamoDB]] - Production NoSQL in an Hour: Introduction to Amazon DynamoDB
 * [[Why You Need to Stop Worrying About prodweb001 And Start Loving i-98fb9856]]
-* [[PostgreSQL]]
+* [[Amazon RDS PostgreSQL]]
 
 ## External links
 

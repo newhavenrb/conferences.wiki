@@ -20,4 +20,4 @@ Tests
 * 10 instances...
 * geekbench (blackbox)
 * Testing at scale means you might have to do some thinking about data storage and parsing
-* Filesystem, system calls, etc can greatly influence results of CPU, etc
+* Filesystem, system calls, etc can greatly influence results of CPU, etc.

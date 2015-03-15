@@ -93,7 +93,7 @@ Singleton Class (Eigenclass): a singleton method is a method defined on an insta
 ### Rails attributes, Rails dynmaic finders
 
       def method_missing(meth, *args)
-        if metho.to_s =~ /^find_by_(.+)$/
+        if meth.to_s =~ /^find_by_(.+)$/
           find_by_attributes(attr, *args)
         else
           super

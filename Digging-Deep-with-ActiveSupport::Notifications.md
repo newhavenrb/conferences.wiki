@@ -26,8 +26,6 @@ people know.
 
 #### How it Works
 
-##### #subscribe, #instrument #
-
 *Sending messages*
 ```ruby
 AS::Notif.instrument 'messagename', :extra => 'args'
@@ -39,7 +37,7 @@ end
 ```
 *Subscribing*
 
-# Subscribe w/ string or regex for message name
+#### Subscribe w/ string or regex for message name
 ```ruby
 AS::Notif.subscribe 'messagename' do |*args|
   # work with the data in here

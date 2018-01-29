@@ -26,23 +26,25 @@ people know.
 
 #### How it Words
 
-#subscribe, #instrument
+# subscribe, # instrument
 
 *Sending messages*
-
+```ruby
 AS::Notif.instrument 'messagename', :extra => 'args'
-
+```
+```ruby
 AS::Notif.instrument 'messagename', :extra => 'args' do
  # stuff in here is timed
 end
-
+```
 *Subscribing*
 
 # Subscribe w/ string or regex for message name
+```ruby
 AS::Notif.subscribe 'messagename' do |*args|
   # work with the data in here
 end
-
+```
 
 #### Rails hooks
 

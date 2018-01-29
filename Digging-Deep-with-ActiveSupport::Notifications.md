@@ -24,9 +24,9 @@
 people know.
 
 
-#### How it Words
+#### How it Works
 
-# subscribe, # instrument
+##### #subscribe, #instrument #
 
 *Sending messages*
 ```ruby
